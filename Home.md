@@ -24,7 +24,7 @@ This is very much a work in progress. See [this mail thread](http://foodsoft.512
 * mta handles mail
   * directs received mail to one of the foodsoft or sharedlists instances (based on email address / domain name)
   * would make sense to also handle sending mail (the green line in the diagram is now for receiving mail)
-  * may need to adapt foodsoft + sharedlists to handle adding an email address prefix (not for domain, I guess)
+  * may need to adapt foodsoft + sharedlists to handle adding an email address prefix **done**
 * fsmain
   * main foodsoft instance running foodcoops/foodsoft fork
   * (in the future this will also run a mail server for handling replies, this is currently in beta by @paroga)
