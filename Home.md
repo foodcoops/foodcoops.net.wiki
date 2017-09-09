@@ -11,4 +11,5 @@ Happens through the [foodsoft-global-ops mailing list](http://foodsoft.51229.x6.
 ## Setup
 
 This is very much a work in progress. See also [this mail thread](http://foodsoft.51229.x6.nabble.com/Infrastructure-proposal-td1447.html).
+
 ![system setup](http://foodsoft.51229.x6.nabble.com/attachment/1447/0/jndkliigepdffoco.png)
