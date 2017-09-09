@@ -11,3 +11,25 @@ Happens through the [foodsoft-global-ops mailing list](http://foodsoft.51229.x6.
 ## Setup
 
 This is very much a work in progress. See [this mail thread](http://foodsoft.51229.x6.nabble.com/Infrastructure-proposal-td1447.html).
+
+[![technical setup](files/foodsoft-global-production-setup.png)](files/foodsoft-global-production-setup.pdf)
+
+
+* _wwwfront_ provides https and redirects to different containers based on url (which foodsoft version or sharedlists)
+* _db_ stores the data
+  * one username/password for each container
+* _redis_ is used by different notifiers
+  * remember to use different queue names for different instances
+  * could also use one instance per foodsoft instance
+* mta handles mail
+  * directs received mail to one of the foodsoft or sharedlists instances (based on email address / domain name)
+  * would make sense to also handle sending mail (the green line in the diagram is now for receiving mail)
+  * may need to adapt foodsoft + sharedlists to handle adding an email address prefix (not for domain, I guess)
+* fsmain
+  * main foodsoft instance running foodcoops/foodsoft fork
+  * (in the future this will also run a mail server for handling replies, this is currently in beta by @paroga)
+* sharedlists
+  * single sharedlists instance
+  * cron for bnn ftp sync
+  * mail server for updating of articles for Dutch suppliers
+

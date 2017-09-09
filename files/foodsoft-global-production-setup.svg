@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.1 r15371"
+   sodipodi:docname="foodsoft-global-production-setup.svg">
+  <defs
+     id="defs2">
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker5461"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotL">
+      <path
+         transform="scale(0.8) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path5459" />
+    </marker>
+    <marker
+       inkscape:stockid="DotL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="DotL"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path5116"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) translate(7.4, 1)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="588.83336"
+     inkscape:cy="414.80174"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="2560"
+     inkscape:window-height="1551"
+     inkscape:window-x="0"
+     inkscape:window-y="49"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-87)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="6.7279763"
+       y="99.885414"
+       id="text4487"><tspan
+         sodipodi:role="line"
+         id="tspan4485"
+         x="6.7279763"
+         y="99.885414"
+         style="font-size:7.76111126px;stroke-width:0.26458332px">Foodsoft global production setup <tspan
+   style="font-style:italic"
+   id="tspan4512">(proposed)</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="271.19791"
+       y="99.02845"
+       id="text4491"><tspan
+         sodipodi:role="line"
+         id="tspan4489"
+         x="271.19791"
+         y="99.02845"
+         style="font-size:3.52777767px;stroke-width:0.26458332px">20170902</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="163.4747"
+       y="154.314"
+       id="text4572"><tspan
+         sodipodi:role="line"
+         id="tspan4570"
+         x="163.4747"
+         y="156.65494"
+         style="stroke-width:0.26458332px"></tspan></text>
+    <g
+       id="g5740"
+       transform="translate(-1.5875)">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4995"
+         d="m 58.129377,139.05122 17.757925,6.17844"
+         style="fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4997"
+         d="m 58.129377,139.05122 17.757925,38.75664"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4999"
+         d="m 58.129377,139.05122 17.602605,69.43575"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path5001"
+         d="m 58.129377,139.05122 17.6026,102.5661"
+         style="fill:none;fill-rule:evenodd;stroke:#808000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <rect
+         ry="3.3278213"
+         rx="3.327821"
+         y="113.58226"
+         x="9.9810658"
+         height="150.63957"
+         width="228.31616"
+         id="rect4514"
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <text
+         transform="scale(1.0000598,0.99994019)"
+         id="text4520"
+         y="119.97392"
+         x="12.258313"
+         style="font-style:normal;font-weight:normal;font-size:2.41589975px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           y="119.97392"
+           x="12.258313"
+           id="tspan4518"
+           sodipodi:role="line">Virtual server: [name]<tspan
+   id="tspan4526"
+   style="font-size:3.86543941px;fill:#000000;stroke-width:0.26458332px"> - [specs]</tspan></tspan><tspan
+           id="tspan4631"
+           style="font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           y="122.9938"
+           x="12.258313"
+           sodipodi:role="line" /><tspan
+           id="tspan4633"
+           style="font-style:italic;font-size:3.86543941px;fill:#000000;stroke-width:0.26458332px"
+           y="126.39021"
+           x="12.258313"
+           sodipodi:role="line">runs docker instances + sshd</tspan></text>
+      <g
+         style="stroke-width:1.09517515"
+         transform="matrix(0.91315058,0,0,0.91304135,34.48666,3.8849615)"
+         id="g4589">
+        <rect
+           ry="3.6447654"
+           rx="3.6443291"
+           y="139.00595"
+           x="45.357143"
+           height="32.316952"
+           width="170.65623"
+           id="rect4528"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.8706642, 0.8706642;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4534"
+           y="145.62053"
+           x="48.040771"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px"
+             y="145.62053"
+             x="48.040771"
+             id="tspan4532"
+             sodipodi:role="line">Foodsoft: fsmain <tspan
+   style="font-size:4.23333311px;fill:#000000;stroke-width:0.28976506px"
+   id="tspan4542">- [specs]</tspan></tspan></text>
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4544"
+           width="52.12413"
+           height="16.630941"
+           x="48.569942"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="51.215771"
+           y="155.75032"
+           id="text4548"><tspan
+             sodipodi:role="line"
+             id="tspan4546"
+             x="51.215771"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px">Rails webserver</tspan><tspan
+             sodipodi:role="line"
+             x="51.215771"
+             y="159.05762"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4550"></tspan><tspan
+             sodipodi:role="line"
+             x="51.215771"
+             y="162.77728"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4562">port 80</tspan></text>
+        <text
+           id="text4558"
+           y="155.75032"
+           x="106.24907"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             id="tspan4556"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="106.24907"
+             sodipodi:role="line">Worker (notifier)</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="162.34077"
+           y="155.75032"
+           id="text4568"><tspan
+             sodipodi:role="line"
+             x="162.34077"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4566">Cron</tspan></text>
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="103.99952"
+           height="16.630941"
+           width="52.12413"
+           id="rect4591"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4593"
+           width="52.12413"
+           height="16.630941"
+           x="159.42912"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="212.77422"
+           y="145.62053"
+           id="text4713"><tspan
+             sodipodi:role="line"
+             id="tspan4711"
+             x="212.77422"
+             y="145.62053"
+             style="font-size:4.23333311px;text-align:end;text-anchor:end;fill:#000000;stroke-width:0.28976506px">foodcoops/foodsoft</tspan></text>
+      </g>
+      <g
+         style="opacity:0.3;stroke-width:1.09517515"
+         id="g4749"
+         transform="matrix(0.91315058,0,0,0.91304135,34.48666,36.739236)">
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.8706642, 0.8706642;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4715"
+           width="170.65623"
+           height="32.316952"
+           x="45.357143"
+           y="139.00595"
+           rx="3.6443291"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="48.040771"
+           y="145.62053"
+           id="text4721"><tspan
+             sodipodi:role="line"
+             id="tspan4719"
+             x="48.040771"
+             y="145.62053"
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px">Foodsoft: fsadam <tspan
+   id="tspan4717"
+   style="font-size:4.23333311px;fill:#000000;stroke-width:0.28976506px">- [specs]</tspan></tspan></text>
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="48.569942"
+           height="16.630941"
+           width="52.12413"
+           id="rect4723"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4731"
+           y="155.75032"
+           x="51.215771"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="51.215771"
+             id="tspan4725"
+             sodipodi:role="line">Rails webserver</tspan><tspan
+             id="tspan4727"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="159.05762"
+             x="51.215771"
+             sodipodi:role="line"></tspan><tspan
+             id="tspan4729"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="162.77728"
+             x="51.215771"
+             sodipodi:role="line">port 80</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="106.24907"
+           y="155.75032"
+           id="text4735"><tspan
+             sodipodi:role="line"
+             x="106.24907"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4733">Worker  (notifier)</tspan></text>
+        <text
+           id="text4739"
+           y="155.75032"
+           x="162.34077"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             id="tspan4737"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="162.34077"
+             sodipodi:role="line">Cron</tspan></text>
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4741"
+           width="52.12413"
+           height="16.630941"
+           x="103.99952"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="159.42912"
+           height="16.630941"
+           width="52.12413"
+           id="rect4743"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4747"
+           y="145.62053"
+           x="212.77422"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;text-align:end;text-anchor:end;fill:#000000;stroke-width:0.28976506px"
+             y="145.62053"
+             x="212.77422"
+             id="tspan4745"
+             sodipodi:role="line">foodcoop-adam/foodsoft</tspan></text>
+      </g>
+      <g
+         style="opacity:0.3;stroke-width:1.09517515"
+         transform="matrix(0.91315058,0,0,0.91304135,34.48666,69.593509)"
+         id="g4785">
+        <rect
+           ry="3.6447654"
+           rx="3.6443291"
+           y="139.00595"
+           x="45.357143"
+           height="32.316952"
+           width="170.65623"
+           id="rect4751"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.8706642, 0.8706642;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4757"
+           y="145.62053"
+           x="48.040771"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px"
+             y="145.62053"
+             x="48.040771"
+             id="tspan4755"
+             sodipodi:role="line">Foodsoft: fsvkmk <tspan
+   style="font-size:4.23333311px;fill:#000000;stroke-width:0.28976506px"
+   id="tspan4753">- [specs]</tspan></tspan></text>
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4759"
+           width="52.12413"
+           height="16.630941"
+           x="48.569942"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="51.215771"
+           y="155.75032"
+           id="text4767"><tspan
+             sodipodi:role="line"
+             id="tspan4761"
+             x="51.215771"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px">Rails webserver</tspan><tspan
+             sodipodi:role="line"
+             x="51.215771"
+             y="159.05762"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4763"></tspan><tspan
+             sodipodi:role="line"
+             x="51.215771"
+             y="162.77728"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4765">port 80</tspan></text>
+        <text
+           id="text4771"
+           y="155.75032"
+           x="106.24907"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             id="tspan4769"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="106.24907"
+             sodipodi:role="line">Worker  (notifier)</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="162.34077"
+           y="155.75032"
+           id="text4775"><tspan
+             sodipodi:role="line"
+             x="162.34077"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4773">Cron</tspan></text>
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="103.99952"
+           height="16.630941"
+           width="52.12413"
+           id="rect4777"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4779"
+           width="52.12413"
+           height="16.630941"
+           x="159.42912"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="212.77422"
+           y="145.62053"
+           id="text4783"><tspan
+             sodipodi:role="line"
+             id="tspan4781"
+             x="212.77422"
+             y="145.62053"
+             style="font-size:4.23333311px;text-align:end;text-anchor:end;fill:#000000;stroke-width:0.28976506px">foodcoop-adam/foodsoft</tspan></text>
+      </g>
+      <g
+         style="stroke-width:1.09517515"
+         id="g4821"
+         transform="matrix(0.91315058,0,0,0.91304135,34.48666,102.44781)">
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.8706642, 0.8706642;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4787"
+           width="170.65623"
+           height="32.316952"
+           x="45.357143"
+           y="139.00595"
+           rx="3.6443291"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="48.040771"
+           y="145.62053"
+           id="text4793"><tspan
+             sodipodi:role="line"
+             id="tspan4791"
+             x="48.040771"
+             y="145.62053"
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px">Sharedlists: sharedlists <tspan
+   id="tspan4789"
+   style="font-size:4.23333311px;fill:#000000;stroke-width:0.28976506px">- [specs]</tspan></tspan></text>
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="48.569942"
+           height="16.630941"
+           width="52.12413"
+           id="rect4795"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4803"
+           y="155.75032"
+           x="51.215771"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="51.215771"
+             id="tspan4797"
+             sodipodi:role="line">Rails webserver</tspan><tspan
+             id="tspan4799"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="159.05762"
+             x="51.215771"
+             sodipodi:role="line"></tspan><tspan
+             id="tspan4801"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="162.77728"
+             x="51.215771"
+             sodipodi:role="line">port 80</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="106.24907"
+           y="155.75032"
+           id="text4807"><tspan
+             sodipodi:role="line"
+             x="106.24907"
+             y="155.75032"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             id="tspan4805">Mail server</tspan><tspan
+             id="tspan4823"
+             sodipodi:role="line"
+             x="106.24907"
+             y="159.05762"
+             style="font-size:4.23333311px;stroke-width:0.28976506px" /><tspan
+             id="tspan4825"
+             sodipodi:role="line"
+             x="106.24907"
+             y="162.77728"
+             style="font-size:4.23333311px;stroke-width:0.28976506px">port 25</tspan></text>
+        <text
+           id="text4811"
+           y="155.75032"
+           x="162.34077"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             id="tspan4809"
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="155.75032"
+             x="162.34077"
+             sodipodi:role="line">Cron</tspan></text>
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4813"
+           width="52.12413"
+           height="16.630941"
+           x="103.99952"
+           y="150.34525"
+           rx="3.6443288"
+           ry="3.6447654" />
+        <rect
+           ry="3.6447654"
+           rx="3.6443288"
+           y="150.34525"
+           x="159.42912"
+           height="16.630941"
+           width="52.12413"
+           id="rect4815"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#666666;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.29022141, 1.74132835;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4819"
+           y="145.62053"
+           x="212.77422"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:end;letter-spacing:0px;word-spacing:0px;text-anchor:end;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;text-align:end;text-anchor:end;fill:#000000;stroke-width:0.28976506px"
+             y="145.62053"
+             x="212.77422"
+             id="tspan4817"
+             sodipodi:role="line">foodcoops/sharedlists</tspan></text>
+      </g>
+      <g
+         style="stroke-width:1.09517515"
+         transform="matrix(0.91315058,0,0,0.91304135,-46.795972,-118.42124)"
+         id="g4891">
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.87066421, 0.87066421;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4528-6"
+           width="47.058018"
+           height="22.678558"
+           x="67.752235"
+           y="300.87427"
+           rx="3.6443291"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="70.435867"
+           y="308.54718"
+           id="text4534-7"><tspan
+             sodipodi:role="line"
+             id="tspan4532-5"
+             x="70.435867"
+             y="308.54718"
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px">Database: db</tspan></text>
+        <text
+           id="text4713-5"
+           y="314.40582"
+           x="70.429192"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px"
+             y="314.40582"
+             x="70.429192"
+             id="tspan4711-6"
+             sodipodi:role="line">mariadb / mysql</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="70.429192"
+           y="319.69748"
+           id="text5051"><tspan
+             sodipodi:role="line"
+             id="tspan5049"
+             x="70.429192"
+             y="319.69748"
+             style="font-size:4.23333311px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px">port 3306</tspan></text>
+        <path
+           inkscape:connector-curvature="0"
+           id="path5053"
+           d="M 67.530477,292.52133 H 58.73731"
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#DotL)" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker5461)"
+           d="M 67.530477,375.0714 H 58.73731"
+           id="path5457"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         style="stroke-width:1.09517515"
+         id="g4903"
+         transform="matrix(0.91315058,0,0,0.91304135,-46.795972,-91.26122)">
+        <rect
+           ry="3.6447654"
+           rx="3.6443291"
+           y="298.75757"
+           x="67.752235"
+           height="22.678558"
+           width="47.058018"
+           id="rect4893"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#800000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.87066421, 0.87066421;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           id="text4897"
+           y="306.95966"
+           x="70.435867"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px"
+             y="306.95966"
+             x="70.435867"
+             id="tspan4895"
+             sodipodi:role="line">Redis: redis</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="70.60537"
+           y="312.28912"
+           id="text4901"><tspan
+             sodipodi:role="line"
+             id="tspan4899"
+             x="70.60537"
+             y="312.28912"
+             style="font-size:4.23333311px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px">redis</tspan></text>
+        <text
+           id="text5007-2"
+           y="317.61615"
+           x="70.60537"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="317.61615"
+             x="70.60537"
+             id="tspan5005-9"
+             sodipodi:role="line">port 6379</tspan></text>
+      </g>
+      <g
+         style="stroke-width:1.09517515"
+         transform="matrix(0.91315058,0,0,0.91304135,-1.4088568,10.856139)"
+         id="g4975">
+        <rect
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#008000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.87066421, 0.87066421;stroke-dashoffset:0;stroke-opacity:1"
+           id="rect4905"
+           width="47.058018"
+           height="22.678558"
+           x="18.048367"
+           y="214.96027"
+           rx="3.6443291"
+           ry="3.6447654" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="20.731998"
+           y="223.16237"
+           id="text4909"><tspan
+             sodipodi:role="line"
+             id="tspan4907"
+             x="20.731998"
+             y="223.16237"
+             style="font-size:5.64444447px;fill:#000000;stroke-width:0.28976506px">MTA: mta</tspan></text>
+        <text
+           id="text4913"
+           y="228.64684"
+           x="21.366116"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px"
+             y="228.64684"
+             x="21.366116"
+             id="tspan4911"
+             sodipodi:role="line">postfix</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="21.366116"
+           y="234.31268"
+           id="text5047"><tspan
+             sodipodi:role="line"
+             id="tspan5045"
+             x="21.366116"
+             y="234.31268"
+             style="font-size:4.23333311px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px">port 25</tspan></text>
+      </g>
+      <path
+         style="fill:none;fill-rule:evenodd;stroke:#008000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m 57.9568,212.62826 17.775179,28.98906"
+         id="path4958"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4917"
+         d="M 58.301952,162.41507 75.731983,144.81456"
+         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="m 58.301952,162.69116 17.430031,14.7016"
+         id="path4921"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4923"
+         d="m 58.301952,162.69116 17.430031,45.79581"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4925"
+         d="m 58.301952,162.69116 17.430031,78.92616"
+         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4929"
+         d="m 58.112123,188.19559 17.77518,20.70647"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#800000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4931"
+         d="m 58.112123,188.19559 17.77518,-10.38773"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#800000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4933"
+         d="m 58.112123,188.19559 17.77518,-42.96593"
+         style="fill:none;fill-rule:evenodd;stroke:#800000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4960"
+         d="m 57.956799,212.62826 17.930502,-67.3986"
+         style="opacity:0.2;fill:none;fill-rule:evenodd;stroke:#008000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <g
+         style="stroke-width:1.09517515"
+         id="g4987"
+         transform="matrix(0.91315058,0,0,0.91304135,-46.795972,-142.57881)">
+        <rect
+           ry="3.6447654"
+           rx="3.6443291"
+           y="300.87427"
+           x="67.752235"
+           height="22.678558"
+           width="47.058018"
+           id="rect4977"
+           style="opacity:1;fill:none;fill-opacity:1;stroke:#808000;stroke-width:0.29022139;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:0.87066421, 0.87066421;stroke-dashoffset:0;stroke-opacity:1" />
+        <text
+           transform="scale(0.97776635,1.0227392)"
+           id="text4981"
+           y="301.68704"
+           x="72.045952"
+           style="font-style:normal;font-weight:normal;font-size:2.58700681px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:5.51894808px;fill:#000000;stroke-width:0.28976506px"
+             y="301.68704"
+             x="72.045952"
+             id="tspan4979"
+             sodipodi:role="line">Web: wwwfront</tspan></text>
+        <text
+           transform="scale(0.96177835,1.0397406)"
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:2.54470515px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="73.060112"
+           y="302.3887"
+           id="text4985"><tspan
+             id="tspan4993"
+             sodipodi:role="line"
+             x="73.060112"
+             y="302.3887"
+             style="font-size:4.07152796px;text-align:start;text-anchor:start;fill:#000000;stroke-width:0.28976506px">haproxy+letsencrypt</tspan></text>
+        <text
+           id="text5007"
+           y="320.26581"
+           x="70.238808"
+           style="font-style:normal;font-weight:normal;font-size:2.64583325px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.28976506px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333311px;stroke-width:0.28976506px"
+             y="320.26581"
+             x="70.238808"
+             id="tspan5005"
+             sodipodi:role="line">port 80</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g5794"
+       transform="translate(0,-0.52916667)">
+      <rect
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect4514-1"
+         width="48.711037"
+         height="22.575748"
+         x="240.74911"
+         y="113.96474"
+         rx="3.3278208"
+         ry="3.3278213" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:2.41589975px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="242.88506"
+         y="120.61466"
+         id="text4520-2"
+         transform="scale(1.0000598,0.9999402)"><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="120.61466"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan4633-3">Github</tspan><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="123.63454"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5814" /><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="126.94324"
+           style="font-style:normal;font-size:3.52777767px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5818">Code, configuration and</tspan><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="130.25194"
+           style="font-style:normal;font-size:3.52777767px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5848">documentation.</tspan></text>
+    </g>
+    <g
+       id="g5832"
+       transform="translate(0,26.458334)">
+      <rect
+         ry="3.3278213"
+         rx="3.3278208"
+         y="113.96474"
+         x="240.74911"
+         height="22.575748"
+         width="48.711037"
+         id="rect5822"
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <text
+         transform="scale(1.0000598,0.9999402)"
+         id="text5830"
+         y="120.61466"
+         x="242.88506"
+         style="font-style:normal;font-weight:normal;font-size:2.41589975px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           id="tspan5824"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           y="120.61466"
+           x="242.88506"
+           sodipodi:role="line">DNS provider</tspan><tspan
+           id="tspan5826"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           y="123.63454"
+           x="242.88506"
+           sodipodi:role="line" /><tspan
+           id="tspan5828"
+           style="font-style:normal;font-size:3.52777767px;fill:#000000;stroke-width:0.26458332px"
+           y="126.65441"
+           x="242.88506"
+           sodipodi:role="line" /></text>
+    </g>
+    <g
+       transform="translate(0,53.445836)"
+       id="g5844">
+      <rect
+         style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499996;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="rect5834"
+         width="48.711037"
+         height="22.575748"
+         x="240.74911"
+         y="113.96474"
+         rx="3.3278208"
+         ry="3.3278213" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:2.41589975px;line-height:125%;font-family:Sans;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="242.88506"
+         y="120.61466"
+         id="text5842"
+         transform="scale(1.0000598,0.9999402)"><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="120.61466"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5836">Nabble</tspan><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="123.63454"
+           style="font-style:normal;font-size:5.15391922px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5838" /><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="126.94324"
+           style="font-style:normal;font-size:3.52777767px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5840">Mailing lists for</tspan><tspan
+           sodipodi:role="line"
+           x="242.88506"
+           y="130.25194"
+           style="font-style:normal;font-size:3.52777767px;fill:#000000;stroke-width:0.26458332px"
+           id="tspan5846">communication</tspan></text>
+    </g>
+  </g>
+</svg>
