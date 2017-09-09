@@ -1,4 +1,4 @@
-This repository is for the configuration of the future foodcoops.net infrastructure. The global operations team manages this to keep the systems running smoothly. Of course the core software would be [Foodsoft](https://github.com/foodcoops/foodsoft) with [Sharedlists](https://github.com/foodcoops/sharedlists), but other software may become available in the future as well.
+This repository is for the configuration of the future foodcoops.net infrastructure. The global operations team manages this to keep the systems running smoothly. Of course the core software would be [Foodsoft](https://github.com/foodcoops/foodsoft) with [sharedlists](https://github.com/foodcoops/sharedlists), but other software may become available in the future as well.
 
 ## Getting ready for launch
 
